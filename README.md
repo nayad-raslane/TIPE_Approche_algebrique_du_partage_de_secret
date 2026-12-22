@@ -6,6 +6,7 @@ Projet réalisé dans le cadre de mon TIPE (CPGE MPI, 2025–2026) autour des m�
 - `Algebre_secret.py` : implémentation orientée objet des schémas de partage de secret de **Shamir** (interpolation de Lagrange) et de **Blakley** (résolution matricielle / pivot de Gauss modulaire, matrices de Vandermonde et de Pascal).
 - `steganographie.py` : chiffrement/déchiffrement **XOR**, dissimulation et extraction **LSB** (canal vert) dans une image RGB, et calcul des métriques de dégradation (**MSE** et **PSNR**).
 - `main.py` : script de démonstration complet (partage d'un message texte via Blakley, sécurisation d'une part par XOR, dissimulation dans une image, validation par PSNR et reconstruction du secret).
+- `presentation_tipe.pdf` : diaporama de présentation du TIPE (démarche, démonstration de l'isomorphisme et résultats visuels).
 
 ## Prérequis
 - Python 3
